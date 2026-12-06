@@ -123,6 +123,6 @@ Cloudflare D1 只在需要多人 / 多设备共享记账、To Do、Ticket 等数
 
 MIT
 
-如果觉得工具对你有帮助，可以请作者喝杯咖啡！
-
 <img src="./wechat-pay.jpg" alt="微信收款码" width="240">
+
+如果觉得工具对你有帮助，可以请作者喝杯咖啡！
